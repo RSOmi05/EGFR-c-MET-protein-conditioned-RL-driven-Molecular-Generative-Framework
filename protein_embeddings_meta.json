@@ -1,0 +1,41 @@
+{
+  "esm_model": "facebook/esm2_t33_650M_UR50D",
+  "hidden_size": 1280,
+  "egfr": {
+    "uniprot": "P00533",
+    "seq_len": 1210,
+    "domain": [
+      712,
+      979
+    ],
+    "shape": [
+      268,
+      1280
+    ]
+  },
+  "met": {
+    "uniprot": "P08581",
+    "seq_len": 1390,
+    "domain": [
+      1078,
+      1345
+    ],
+    "shape": [
+      268,
+      1280
+    ]
+  },
+  "dual": {
+    "order": "EGFR then MET",
+    "shape": [
+      536,
+      1280
+    ],
+    "method": "concatenation"
+  },
+  "cosine_whole_receptor": 0.8991,
+  "cosine_kinase_domain": 0.4233,
+  "gate_threshold": 0.95,
+  "gate_passed": true,
+  "pocket_restricted": false
+}
